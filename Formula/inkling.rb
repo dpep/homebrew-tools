@@ -1,8 +1,8 @@
 class Inkling < Formula
   desc "Tells agents when a pull request, Jira issue or Slack message changes"
   homepage "https://github.com/dpep/inkling"
-  url "https://github.com/dpep/inkling/archive/refs/tags/v0.5.0.tar.gz"
-  sha256 "65f15320e72a9ecbd49fcb43f0031d6b1534e11fbb295e9a1e454b3505734ee2"
+  url "https://github.com/dpep/inkling/archive/refs/tags/v0.5.1.tar.gz"
+  sha256 "04649c1e86edf1fd1a4bffb0038e047e790f4ec4116542f5218dfe3496fab94b"
   license "MIT"
 
   depends_on "rust" => :build
