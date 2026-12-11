@@ -1,8 +1,8 @@
 class Driftr < Formula
   desc "Automatic, recoverable working history for AI-assisted development"
   homepage "https://github.com/dpep/driftr"
-  url "https://github.com/dpep/driftr/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "b065d6d48dd4edf6d47e46f63f91c7ea24045e46a601844bd3edee021244eff7"
+  url "https://github.com/dpep/driftr/archive/refs/tags/v0.2.1.tar.gz"
+  sha256 "27fd66503197f82652e25da3bd9eae6352659a47a1cae198f27c298ad38f5da7"
   license "MIT"
 
   depends_on "rust" => :build
