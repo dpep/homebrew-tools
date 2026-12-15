@@ -1,8 +1,8 @@
 class Rwr < Formula
   desc "Ruby structural search and rewrites"
   homepage "https://github.com/dpep/rwr"
-  url "https://github.com/dpep/rwr/archive/refs/tags/v0.7.0.tar.gz"
-  sha256 "00c486af1a9b9429932888234ef7c79e06f9ed7cdc21efee2243d9c0dd79f4c0"
+  url "https://github.com/dpep/rwr/archive/refs/tags/v0.8.0.tar.gz"
+  sha256 "d85230de4823e653bbd9c183a30be9a0642e6f1f0ab33046e79a83598ca23731"
   license "MIT"
 
   depends_on "rust" => :build
