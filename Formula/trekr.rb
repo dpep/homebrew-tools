@@ -1,8 +1,8 @@
 class Trekr < Formula
   desc "Ruby code intelligence — position to meaning, definition to references"
   homepage "https://github.com/dpep/trekr"
-  url "https://github.com/dpep/trekr/archive/refs/tags/v0.12.1.tar.gz"
-  sha256 "19a78d586502f9e0f43526af6b597402203954197f30289171dd49a60188443b"
+  url "https://github.com/dpep/trekr/archive/refs/tags/v0.12.2.tar.gz"
+  sha256 "d470a6cbca128b704ed5757a135ae6541ca434677a1357a9fdab78d0e400f18d"
   license "MIT"
 
   depends_on "rust" => :build
