@@ -1,8 +1,8 @@
 class Launder < Formula
   desc "Share logs safely"
   homepage "https://github.com/dpep/launder"
-  url "https://github.com/dpep/launder/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "8f458cee790c1f06cbdd95337e4d87f583bea6843c14cf3ecc28276694983f60"
+  url "https://github.com/dpep/launder/archive/refs/tags/v0.3.1.tar.gz"
+  sha256 "d2a75ce8a8ff00e990a79da1381a6a87c35badb706a4114c543eb3c8c1f2eb92"
   license "MIT"
 
   depends_on "rust" => :build
