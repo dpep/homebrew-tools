@@ -1,8 +1,8 @@
 class Inkling < Formula
   desc "Tells agents when a pull request, Jira issue or Slack message changes"
   homepage "https://github.com/dpep/inkling"
-  url "https://github.com/dpep/inkling/archive/refs/tags/v0.7.1.tar.gz"
-  sha256 "e1b7b6aa43be0305c25a4ff42f157c416f918f33ffa9481383b4f05b363edc19"
+  url "https://github.com/dpep/inkling/archive/refs/tags/v0.8.0.tar.gz"
+  sha256 "84413fb82746bd6d5e5a8f45dfd303bad62fe999af5200affff6319f3d2bcd97"
   license "MIT"
 
   depends_on "rust" => :build
@@ -17,8 +17,7 @@ class Inkling < Formula
     # Every path points into the sandbox, so nothing touches a real store.
     args = %W[
       --config #{testpath}/config.toml
-      --state #{testpath}/state.json
-      --watches #{testpath}/watches.json
+      --state #{testpath}/state
       --log-dir #{testpath}/logs
     ]
     assert_match "watching nothing", shell_output("#{bin}/inkling #{args.join(" ")} watch")
