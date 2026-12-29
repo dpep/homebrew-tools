@@ -1,8 +1,8 @@
 class Rq < Formula
   desc "Reference Query — find the code you're looking for"
   homepage "https://github.com/dpep/rq"
-  url "https://github.com/dpep/rq/archive/refs/tags/v0.62.0.tar.gz"
-  sha256 "c99fe4942bca4b864797f9e4735b570831ab6c5950bf80322a649435487f3b4f"
+  url "https://github.com/dpep/rq/archive/refs/tags/v0.62.1.tar.gz"
+  sha256 "dc5f52cdccef84274d85ea978b1c2a3fb1b8bb36fe5a3b06bbef7ae6eb917534"
   license "MIT"
 
   depends_on "rust" => :build
